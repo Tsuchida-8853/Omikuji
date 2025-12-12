@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>おみくじ</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card" aria-labelledby="omikuji-title">
+      <h1 id="omikuji-title" class="title">おみくじ</h1>
+
+      <div class="result-area" aria-live="polite" aria-atomic="true">
+        <div class="result-card" id="resultCard">
+          <span class="result-text" id="resultText">引いてみてください</span>
+        </div>
+      </div>
+
+      <button id="drawBtn" class="draw-btn" type="button">おみくじを引く</button>
+
+      <p class="hint">おみくじはブラウザだけで動作します。スマホでも見やすい設計です。</p>
+    </section>
+  </main>
+</body>
+</html>
