@@ -1,6 +1,6 @@
 // おみくじの結果リスト
 const RESULTS = [
-  { key: 'daikichi', label: '大吉' },
+  { key: 'daikichi', label: '大大吉！' },
   { key: 'chukichi', label: '中吉' },
   { key: 'shokichi', label: '小吉' },
   { key: 'kichi', label: '吉' },
